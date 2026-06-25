@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integrated SDG Solutions Project - Presentation Schedule</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+            --text-main: #333333;
+            --text-muted: #666666;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding-bottom: 50px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+        }
+
+        header h2 {
+            font-size: 1.2rem;
+            font-weight: 300;
+            opacity: 0.9;
+            margin-bottom: 1rem;
+        }
+
+        header .date-badge {
+            display: inline-block;
+            background-color: #e74c3c;
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin: 2.5rem 0 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid #ddd;
+        }
+
+        .schedule-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+
+        .card-header {
+            padding: 1rem;
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: #333;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .card-header::before {
+            content: '⏱';
+            margin-right: 8px;
+            font-size: 1.1em;
+        }
+
+        .card-body {
+            padding: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .student-list {
+            list-style: none;
+        }
+
+        .student-list li {
+            padding: 0.4rem 0;
+            border-bottom: 1px dashed #eee;
+            font-size: 0.95rem;
+            color: var(--text-main);
+        }
+
+        .student-list li:last-child {
+            border-bottom: none;
+        }
+
+        /* Thematic Colors matching the original spreadsheet's visual groupings */
+        .time-yellow .card-header { background-color: #f1c40f; color: #000; }
+        .time-orange .card-header { background-color: #e67e22; color: #fff; }
+        .time-blue .card-header { background-color: #3498db; color: #fff; }
+        .time-green .card-header { background-color: #2ecc71; color: #000; }
+        .time-purple .card-header { background-color: #9b59b6; color: #fff; }
+        .time-light-purple .card-header { background-color: #c3b7e4; color: #000; }
+        .time-cyan .card-header { background-color: #00e5ff; color: #000; }
+        .time-beige .card-header { background-color: #f5e0c3; color: #000; }
+        .time-red .card-header { background-color: #d96459; color: #fff; }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.8rem; }
+            .section-title { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Integrated SDG Solutions Project</h1>
+        <h2>Integrative Programming & Technologies | Event-Driven Programming | Advance Database</h2>
+        <div class="date-badge">Monday, June 29, 2026</div>
+    </header>
+
+    <div class="container">
+        
+        <!-- BSIT2B Section (Morning Schedule) -->
+        <h2 class="section-title">BSIT2B (Morning Session)</h2>
+        <div class="schedule-grid">
+            
+            <div class="card time-yellow">
+                <div class="card-header">8:00 AM - 8:45 AM</div>
+                <div class="card-body">
+                    <ul class="student-list">
+                        <li>SOLIS, ALLEN ALDRICH SALCEDO</li>
+                        <li>SIBAL, RAFAEL JOHN RODRIGUEZ</li>
+                        <li>MACALINCAG, FRANCESCO ALESSI PASCUAL</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card time-beige">
+                <div class="card-header">8:45 AM - 9:30 AM</div>
+                <div class="card-body">
+                    <ul class="student-list">
+                        <li>TAJO, JERZEY MARC GARCIA</li>
+                        <li>REYES, SEANIA LUTZSHERL MACLANG</li>
+                        <li>PECONCILLO, HANNAH FAITH PULE</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card time-cyan">
+                <div class="card-header">9:30 AM - 10:15 AM</div>
+                <div class="card-body">
+                    <ul class="student-list">
+                        <li>IGNACIO, NOAH EMMANUEL SANTIAGO</li>
+                        <li>VILLANUEVA, LANCE RAFAEL GACU</li>
+                        <li>TENORIO, STEPHEN TAOPO</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card time-cyan">
+                <div class="card-header">10:15 AM - 11:00 AM</div>
+                <div class="card-body">
+                    <ul class="student-list">
+                        <li>BAYAN, JAN-ROBERT RECLAMADO</li>
+                        <li>RICARZE, KIAN CARLO NOFFIES</li>
+                        <li>URTAL, DAIICHIRO HERNANDEZ</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card time-light-purple">
+                <div class="card-header">11:00 AM - 11:45 AM</div>
+                <div class="card-body">
+                    <ul class="student-list">
+                        <li>RAMOS, ALYSSANDRA NICOLE GERONIMO</li>
+                        <li>SISON, YURI JOAQUIN ACOSTA</li>
+                        <li>SAMBAT, TIMOTHY GACIAS</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card time-red">
+                <div class="card-header">11:45 AM - 12:30 PM</div>
+                <div class="card-body">
+                    <ul class="student-list">
+                        <li>BOBADILLA, ISAIAH LOUISE MATURGO</li>
+                        <li>ALIVIO, JOHN EDWARD MEER</li>
+                        <li>SALVADOR, EAOUI ZYRYCS</li>
+                        <li>SANCHEZ, ROSS SUOBIRON</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- BSIT2A Section (Afternoon Schedule) -->
+        <h2 class="section-title">BSIT2A (Afternoon Session)</h2>
+        <div class="schedule-grid">
+            
+            <div class="card time-yellow">
+                <div class="card-header">1:00 PM - 1:45 PM</div>
+                <div class="card-body">
+                    <ul class="student-list">
+                        <li>CAWA, LUIS FERNANDO JALANDONI</li>
+                        <li>GASPAR, IVAN JUNIX VELUZ</li>
+                        <li>LOVINO, JILLIAN MARIE ZOSA</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card time-orange">
+                <div class="card-header">1:45 PM - 2:30 PM</div>
+                <div class="card-body">
+                    <ul class="student-list">
+                        <li>FABICULANAN, SHARIF JUSTIN BATO</li>
+                        <li>JACOB, ANISIA ALVA</li>
+                        <li>GONDA, JOHN ISAAC LIZA</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card time-blue">
+                <div class="card-header">2:30 PM - 3:15 PM</div>
+                <div class="card-body">
+                    <ul class="student-list">
+                        <li>JADIE, AZIKIEL AMIR MADRONIO</li>
+                        <li>VARGAS, THOMAS AMURAO</li>
+                        <li>RAMOS, ETHAN CALDERON</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card time-green">
+                <div class="card-header">3:15 PM - 4:00 PM</div>
+                <div class="card-body">
+                    <ul class="student-list">
+                        <li>AZUL, IRAM FERNANDEZ</li>
+                        <li>MASCARDO, JOAQUIN ANDRE MANCENIDO</li>
+                        <li>MARVILLA, ASHLEY MICA GARRIDO</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card time-purple">
+                <div class="card-header">4:00 PM - 4:45 PM</div>
+                <div class="card-body">
+                    <ul class="student-list">
+                        <li>MENDOZA, YUAN MIGUEL VIRATA</li>
+                        <li>SALIAN, AISHA GAURANO</li>
+                        <li>VIRAY, MIKHAELA MARIE LICAS</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card time-light-purple">
+                <div class="card-header">4:45 PM - 5:30 PM</div>
+                <div class="card-body">
+                    <ul class="student-list">
+                        <li>MAGBUHOS, CHRIS BOEN INSIGNE</li>
+                        <li>UY, ALYSSA FAITH SI</li>
+                        <li>AMPARO, SOPHIA DANIELLA LEDESMA</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card time-cyan">
+                <div class="card-header">5:30 PM - 6:15 PM</div>
+                <div class="card-body">
+                    <ul class="student-list">
+                        <li>CASTILLO, STEPHEN CLYDE GABRIEL</li>
+                        <li>CEBEDO, ANDREI JACOB ABAJAR</li>
+                        <li>HICBAN, ALEXIS JOSEPH SEBASTIAN</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
